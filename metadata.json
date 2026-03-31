@@ -1,0 +1,7 @@
+{
+  "name": "Adriana's Voice Agent",
+  "description": "A professional real-time voice agent for Adriana Pontes, powered by Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
